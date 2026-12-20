@@ -1,0 +1,22 @@
+{
+  "siteName": "Mystery Town RP",
+  "season": "Season 8",
+  "tagline": "مدينة لا تنام… وكل قرار فيها يصنع قصتك. مجتمع رول بلاي عربي بإدارة ثابتة وقطاعات حقيقية.",
+  "taglineEn": "A city that never sleeps — every choice writes your story. An Arabic roleplay community with real sectors and steady staff.",
+  "logoUrl": "https://cdn.discordapp.com/attachments/1536111418146033794/1583877165739409408/image.png?ex=6b27fc0f&is=6b26aa8f&hm=b38f3dd489851392b8485e0964e0e78fa2ca3eeec6af6634013a781e1ab305ff",
+  "heroImage": "",
+  "primary": "#d6213a",
+  "accent": "#d4a24c",
+  "discordInvite": "https://discord.gg/mt33",
+  "discordTicket": "https://discord.com/channels/1239962923204349995/1571997815599538206",
+  "serverName": "Mystery Town RP CFW Season 8 — بدون تفعيل",
+  "cfxUrl": "https://cfx.re/join/e66dvap",
+  "cfxCode": "e66dvap",
+  "serverHost": "176.97.212.144",
+  "serverPort": "30120",
+  "f8Command": "connect 176.97.212.144",
+  "directCommand": "connect 176.97.212.144:30120",
+  "contactEmail": "",
+  "purchaseNotice": "الشراء لا يتم إلا عبر القنوات المعتمدة: رابط PayPal الرسمي الظاهر في هذه الصفحة، وتذكرة Discord الرسمية للمدينة. لا تدفع لأي شخص عبر الرسائل الخاصة، ولا تشارك بيانات حسابك. بعد الدفع افتح تذكرة وأرفق إثبات العملية ليتم الاستلام من الإدارة.",
+  "purchaseNoticeEn": "Purchases are only valid through approved channels: the official PayPal link shown on this page and the city's official Discord ticket. Never pay anyone via DMs and never share account credentials. After paying, open a ticket with proof of payment so staff can deliver your purchase."
+}
